@@ -60,11 +60,11 @@ const About = () => {
                   detrás del código.
                 </p>
                 <p>
-                  Hoy trabajo en un equipo de e-commerce y desarrollo con <strong>React</strong>,
-                  <strong> TypeScript</strong> y <strong>Next.js</strong>. Mi último proyecto, Ritmo BA,
+                  En mi trabajo hago frontend en e-commerce sobre Magento. Fuera de él desarrollo con
+                  <strong> React</strong>, <strong>TypeScript</strong> y <strong>Next.js</strong>. Mi último proyecto, Ritmo BA,
                   es una app full-stack con login, base de datos y búsqueda con IA. Me importan los
                   casos borde, la accesibilidad y los estados de error, y busco seguir creciendo como
-                  developer en un equipo remoto.
+                  developer en un equipo de producto.
                 </p>
               </div>
 
