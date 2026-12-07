@@ -13,7 +13,7 @@ const projects = [
     description:
       'App full-stack para descubrir eventos en Buenos Aires: búsqueda en lenguaje natural con IA (Gemini validado con Zod y fallback por palabras clave), login, favoritos y reseñas con Supabase (RLS), mapa con Google Maps, tests con Vitest y CI en GitHub Actions.',
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Zod', 'Gemini API'],
-    github: 'https://github.com/IgnacioDN/pulso-ba',
+    github: 'https://github.com/IgnacioDN/RITMO-BA',
     live: 'https://ritmo-ba.vercel.app',
     image: ritmobaImg,
     status: 'completed',
